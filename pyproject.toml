@@ -1,0 +1,24 @@
+[project]
+name = "embedded-motor-controller"
+version = "0.1.0"
+description = "STM32-inspired embedded motor control simulator"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "PyQt6",
+    "control",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.black]
+line-length = 88
+target-version = ['py312']
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
