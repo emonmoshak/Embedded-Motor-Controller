@@ -20,6 +20,7 @@ The project is structured to resemble professional embedded firmware:
 - **PID Speed Control**: Advanced PID with Anti-Windup, Saturation, and Derivative Filtering.
 - **Real-Time Scheduler**: Simulates embedded interrupt timing (1kHz control loop).
 - **Interactive Dashboard**:
+  ![PID Control Demo](docs/assets/PID.gif)
   - Live Oscilloscope (RPM, Target, Telemetry).
   - Parameter tuning (Kp, Ki, Kd, Target Speed).
   - Theoretical Analysis (Bode Plots, Step Response).
